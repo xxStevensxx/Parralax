@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "iDe6tp4m2vs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Stevens\\OneDrive\\Bureau\\Gaming_Campus\\Projet_2\\projet_img\\projet_img.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Stevens\\.nuget\\packages\\raylib-cs\\7.0.1\\raylib-cs.7.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
